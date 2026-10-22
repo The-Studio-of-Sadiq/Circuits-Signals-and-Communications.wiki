@@ -1,0 +1,1 @@
+Initialising the wiki; the generated pages replace this.
